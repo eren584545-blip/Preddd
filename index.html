@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pred | Hisler Donuk</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      color: #ffffff;
+      overflow-x: hidden;
+      background: url('A_digital_artwork_in_the_cyberpunk_and_horror_art_.png') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      color: #ff0055;
+      text-shadow: 0 0 10px #ff0055;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #00ffee;
+      margin-bottom: 30px;
+    }
+
+    .skull {
+      width: 150px;
+      margin: 0 auto 30px auto;
+      animation: spinSkull 6s linear infinite;
+    }
+
+    @keyframes spinSkull {
+      0% { transform: rotateY(0deg); }
+      100% { transform: rotateY(360deg); }
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ff00cc;
+      border-bottom: 2px solid #00ffff;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .album {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .album img {
+      max-width: 100%;
+      border: 2px solid #ff00cc;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .album a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff0055;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ff0055;
+      transition: background-color 0.3s ease;
+    }
+
+    .album a:hover {
+      background-color: #ff3366;
+    }
+
+    .contact {
+      font-size: 1.1em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="skull">
+      <svg viewBox="0 0 512 512" fill="#ff0055" xmlns="http://www.w3.org/2000/svg">
+        <path d="M256 0C114.6 0 0 114.6 0 256c0 49.4 13.9 95.6 37.9 134.5 3.8 6.1 5.3 13.4 4.2 20.5l-9.7 65.1c-2.8 19.1 13.1 35 32.2 32.2l65.1-9.7c7.1-1.1 14.4.4 20.5 4.2C160.4 498.1 206.6 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0zm-64 192c17.7 0 32 14.3 32 32s-14.3 32-32 32-32-14.3-32-32 14.3-32 32-32zm128 192h-64v-32h64v32zm-64-96c-35.3 0-64-28.7-64-64 0-35.3 28.7-64 64-64s64 28.7 64 64c0 35.3-28.7 64-64 64zm64-64c0-17.7 14.3-32 32-32s32 14.3 32 32-14.3 32-32 32-32-14.3-32-32z"/>
+      </svg>
+    </div>
+    <h1>Pred</h1>
+    <p>Cyberpunk Evreninde Karanlık Seslerin Mühendisi</p>
+  </header>
+
+  <section>
+    <h2>Yeni Single: Hisler Donuk</h2>
+    <div class="album">
+      <img src="Screenshot_315.jpg" alt="Hisler Donuk Albüm Kapağı" />
+      <p><strong>Pred - Hisler Donuk</strong></p>
+      <a href="https://open.spotify.com/track/4CJjydgsyQRp8xS4YmcoVG?si=8e9a94b17dd8453a" target="_blank">Spotify’da Dinle</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>İletişim</h2>
+    <p class="contact">İş birlikleri & prodüksiyon için:<br><br>
+      <a href="mailto:pred@darksound.com" style="color:#ff00cc;">pred@darksound.com</a>
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2025 Pred. Tüm hakları saklıdır.
+  </footer>
+
+</body>
+</html>
